@@ -1,9 +1,9 @@
 *.exe
 /.vs
-*/build
-*/out
-*/output/*
+/build/
+/output/*
 !/output/.gitkeep
+*/out
 *.wav
 *.lib
 *.obj
